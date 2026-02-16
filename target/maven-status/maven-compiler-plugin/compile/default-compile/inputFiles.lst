@@ -1,0 +1,10 @@
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\sink\WideColumnDbSink.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\sink\Sink.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\transform\XmlTransformer.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\App.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\model\Record.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\sink\MessageQueueSink.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\sink\GrpcSink.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\sink\RestApiSink.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\transform\Transformer.java
+C:\Users\KAMYA\fanout-engine\src\main\java\com\fanout\transform\JsonTransformer.java

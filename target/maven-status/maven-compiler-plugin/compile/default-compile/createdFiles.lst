@@ -1,0 +1,10 @@
+com\fanout\model\Record.class
+com\fanout\App.class
+com\fanout\sink\GrpcSink.class
+com\fanout\sink\MessageQueueSink.class
+com\fanout\transform\XmlTransformer.class
+com\fanout\sink\RestApiSink.class
+com\fanout\sink\Sink.class
+com\fanout\transform\JsonTransformer.class
+com\fanout\transform\Transformer.class
+com\fanout\sink\WideColumnDbSink.class
